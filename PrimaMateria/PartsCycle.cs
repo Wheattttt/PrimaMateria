@@ -83,7 +83,7 @@ internal static class PartsCycle
                 }
                 if (!targeted.HasValue() || (!targeted2.HasValue()))
                 {
-                    bondTexture.bondSound.PlaySound(sim.solutionEditor.GetVolumeMultiplier());
+                    Sounds.glyph_calcicbonder.PlaySound(sim.solutionEditor.GetVolumeMultiplier());
                 }
                 return true;
             }
